@@ -1,0 +1,16 @@
+.build/
+.swiftpm/
+build/
+.DS_Store
+xcuserdata/
+DerivedData/
+*.app/
+.codex/
+*.sqlite
+*.sqlite-*
+*.jsonl
+.env
+.env.local
+
+# Keep the original design drafts and prompts local.
+/mockups/
