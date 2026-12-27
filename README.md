@@ -6,7 +6,7 @@ Pick a project to see who's active and what each agent is working on. Skim the s
 
 **[Download Agent Watch for Mac (ZIP)][macos-build]** · Apple silicon · macOS 15+ · [Release notes](https://github.com/awronski/codex-agent-watch/releases/tag/v1.0.0-beta.1) · [Build from source](#build-from-source)
 
-Unzip the beta and open `Agent Watch.app`. The app is ad hoc signed, not notarized by Apple. If macOS blocks it, you can [build it from source](#build-from-source).
+This download is signed with a Developer ID certificate and notarized by Apple. Unzip it and open `Agent Watch.app`.
 
 ![Agent Watch in dark mode showing QA's question to Index, its summary and the original board post](docs/screenshots/message-details.png)
 
